@@ -1,36 +1,38 @@
 {
-  "badges": [
+  "user": {
+    "login": "Dev-Lucinei",
+    "name": "Lucinei",
+    "bio": "Arquiteto da Rede Muse · agentes com gates e evidência · K@-75 Treinamentos",
+    "avatar_url": "https://avatars.githubusercontent.com/u/213948760?v=4",
+    "html_url": "https://github.com/Dev-Lucinei"
+  },
+  "agents": [
     {
-      "image_url": "https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github",
-      "label": "Seguidores",
-      "url": "https://github.com/Dev-Lucinei"
+      "name": "Nagoya",
+      "role": "DNS",
+      "url": "https://github.com/nagoya-lucinei"
     },
     {
-      "image_url": "https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github",
-      "label": "Estrelas",
-      "url": "https://github.com/Dev-Lucinei"
+      "name": "TAMAKOSHI",
+      "role": "TLS",
+      "url": "https://github.com/tamakoshi-agent"
     },
     {
-      "image_url": "https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white",
-      "label": "Python"
+      "name": "Kyoto",
+      "role": "HTTP",
+      "url": "https://github.com/kyoto-zenilda"
     },
     {
-      "image_url": "https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github",
-      "label": "Rede Muse",
-      "url": "https://github.com/rede-muse-lucinei"
+      "name": "Kodama",
+      "role": "Qualidade Python",
+      "url": "https://github.com/kodama-devprogramador"
     }
   ],
   "repos": [
     {
-      "name": "blueprint-ai",
-      "url": "https://github.com/Dev-Lucinei/blueprint-ai",
-      "description": "Ferramenta para criar documentação de implementação com modelos de IA",
-      "language": "TypeScript"
-    },
-    {
       "name": "sdlc-agentico",
       "url": "https://github.com/Dev-Lucinei/sdlc-agentico",
-      "description": "Ciclo de vida de desenvolvimento de software orientado a agentes",
+      "description": "SDLC agêntico",
       "language": "Python"
     },
     {
@@ -90,6 +92,16 @@
       "name": "curso-arquitetura-ia",
       "url": "https://github.com/Dev-Lucinei/curso-arquitetura-ia",
       "description": "Curso de arquitetura de sistemas com IA"
+    },
+    {
+      "name": "authenticator-2fa",
+      "url": "https://github.com/rede-muse-lucinei/authenticator-2fa",
+      "description": "Autenticação em dois fatores (2FA)"
+    },
+    {
+      "name": "infra-agentes",
+      "url": "https://github.com/rede-muse-lucinei/infra-agentes",
+      "description": "Infraestrutura para agentes de IA"
     }
   ],
   "schema_version": 1
