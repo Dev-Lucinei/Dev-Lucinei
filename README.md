@@ -36,14 +36,16 @@ Organização: https://github.com/rede-muse-lucinei
 | [opencode-orchestrator](https://github.com/rede-muse-lucinei/opencode-orchestrator) | Orquestração determinística de agentes com gates e evidência | Python |  |
 | [prototipo-agente](https://github.com/Dev-Lucinei/prototipo-agente) | Protótipo de agente de IA | Python |  |
 | [roadmap-estudos](https://github.com/Dev-Lucinei/roadmap-estudos) | Roteiro de estudos | Python |  |
-| [sdlc-agentico](https://github.com/Dev-Lucinei/sdlc-agentico) | SDLC agêntico | Python |  |
+| [sdlc-agentico](https://github.com/Dev-Lucinei/sdlc-agentico) | Pesquisa e implementação do paradigma do Desenvolvimento Agêntico (A-SDLC) em contexto acadêmico — TCC sobre agentes de IA no ciclo de vida de software | Python |  |
 | [Site-de-divulgacao-de-IA](https://github.com/Dev-Lucinei/Site-de-divulgacao-de-IA) | Site de divulgação de IA | HTML |  |
 <!-- KODAMA:END repos -->
 
-## Bio
+## Método
 
-Arquiteto da Rede Muse · agentes com gates e evidência · K@-75 Treinamentos
+- **Gates antes de merge**: nenhum artefato entra sem validação determinística e evidência.
+- **Especialização por camada**: cada agente tem papel, fronteiras e entregáveis próprios.
+- **Auditoria contínua**: links, descrições e metadados verificados contra a fonte.
 
-## Organização
+## Estatísticas
 
-[rede-muse-lucinei](https://github.com/rede-muse-lucinei)
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Dev-Lucinei&show_icons=true&theme=tokyonight)
