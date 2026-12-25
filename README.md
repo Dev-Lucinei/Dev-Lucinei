@@ -1,0 +1,39 @@
+# Lucinei Mendes — Criador e Arquiteto da Rede Muse
+
+Ecossistema de agentes especializados em camadas funcionais inspiradas na arquitetura de redes: roteamento inteligente, governança rigorosa, artefatos executáveis e engenharia de software de alta qualidade.
+
+<!-- KODAMA:BEGIN badges -->
+[![Estrelas](https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) [![Rede Muse](https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github)](https://github.com/rede-muse-lucinei) [![Seguidores](https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei)
+<!-- KODAMA:END badges -->
+
+## Rede Muse
+
+| Agente | Camada | Papel |
+|---|---|---|
+| [Nagoya](https://github.com/nagoya-lucinei) | DNS | Roteamento, APIs, integração externa, pesquisa e documentação |
+| [TAMAKOSHI](https://github.com/tamakoshi-agent) | TLS | Governança, gates, validadores e auditoria |
+| [Kyoto](https://github.com/kyoto-zenilda) | HTTP | Conteúdo executável, pipelines código+mídia+ensino, entrega |
+| [Kodama](https://github.com/kodama-devprogramador) | Qualidade Python | Revisão, testes, regressão e benchmark |
+
+Organização: https://github.com/rede-muse-lucinei
+
+## Projetos em destaque
+
+<!-- KODAMA:BEGIN repos -->
+| Repositório | Descrição | Linguagem | Tópicos |
+| --- | --- | --- | --- |
+| [Blueprint AI](https://github.com/Dev-Lucinei/blueprint-ai) | Ferramenta para criar documentação de implementação com modelos de IA |  |  |
+| [Byte a Byte](https://github.com/rede-muse-lucinei/byte-a-byte) | Programação + IA — pipeline, motor, skills e pacotes de episódio |  |  |
+| [Chronos](https://github.com/Dev-Lucinei/Chronos) | Ferramentas CLI e sistema de documentação para o ciclo de vida de software |  |  |
+| [Curso_Python](https://github.com/rede-muse-lucinei/Curso_Python) | Material e plataforma de estudo de Python |  |  |
+| [OpenCode Orchestrator](https://github.com/rede-muse-lucinei/opencode-orchestrator) | Orquestração determinística de agentes com gates e evidência |  |  |
+<!-- KODAMA:END repos -->
+
+## Método
+
+Sem contrato não há tarefa. Quem produz não audita. Claim sem evidência executável é parcial, nunca done. Merge e aceite final são humanos.
+
+## Estatísticas
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Dev-Lucinei&show_icons=true&theme=tokyonight)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Lucinei&layout=compact&theme=tokyonight)
