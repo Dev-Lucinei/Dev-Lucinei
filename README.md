@@ -5,7 +5,7 @@
 Ecossistema de agentes especializados em camadas funcionais inspiradas na arquitetura de redes: roteamento inteligente, governança rigorosa, artefatos executáveis e engenharia de software de alta qualidade.
 
 <!-- KODAMA:BEGIN badges -->
-[![Estrelas](https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) [![Rede Muse](https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github)](https://github.com/rede-muse-lucinei) [![Seguidores](https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei)
+[![Seguidores](https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) [![Estrelas](https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) [![Rede Muse](https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github)](https://github.com/rede-muse-lucinei)
 <!-- KODAMA:END badges -->
 
 ## Rede Muse
@@ -36,7 +36,7 @@ Organização: https://github.com/rede-muse-lucinei
 | [opencode-orchestrator](https://github.com/rede-muse-lucinei/opencode-orchestrator) | Orquestração determinística de agentes com gates e evidência | Python |  |
 | [prototipo-agente](https://github.com/Dev-Lucinei/prototipo-agente) | Protótipo de agente de IA | Python |  |
 | [roadmap-estudos](https://github.com/Dev-Lucinei/roadmap-estudos) | Roteiro de estudos | Python |  |
-| [sdlc-agentico](https://github.com/Dev-Lucinei/sdlc-agentico) | Ciclo de vida de software com agentes | Python |  |
+| [sdlc-agentico](https://github.com/Dev-Lucinei/sdlc-agentico) | Ciclo de vida de desenvolvimento de software orientado a agentes | Python |  |
 | [Site-de-divulgacao-de-IA](https://github.com/Dev-Lucinei/Site-de-divulgacao-de-IA) | Site de divulgação de IA | HTML |  |
 <!-- KODAMA:END repos -->
 
