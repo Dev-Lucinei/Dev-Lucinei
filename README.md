@@ -23,7 +23,7 @@ Organização: https://github.com/rede-muse-lucinei
 | Repositório | Descrição | Linguagem | Tópicos |
 | --- | --- | --- | --- |
 | [authenticator-2fa](https://github.com/rede-muse-lucinei/authenticator-2fa) | Autenticação em dois fatores (2FA) |  |  |
-| [curso-arquitetura-ia](https://github.com/rede-muse-lucinei/curso-arquitetura-ia) | Curso de arquitetura de sistemas com IA |  |  |
+| [curso-arquitetura-ia](https://github.com/curso-arquitetura-ia) | Curso de arquitetura de sistemas com IA |  |  |
 | [Curso_Python](https://github.com/rede-muse-lucinei/Curso_Python) | Material e plataforma de estudo de Python |  |  |
 | [infra-agentes](https://github.com/rede-muse-lucinei/infra-agentes) | Infraestrutura e ferramentas da rede de agentes |  |  |
 | [OpenCode Orchestrator](https://github.com/rede-muse-lucinei/opencode-orchestrator) | Orquestração determinística de agentes com gates e evidência |  |  |
