@@ -42,7 +42,7 @@ Organização: https://github.com/rede-muse-lucinei
 
 ## Método
 
-Sem contrato, sem código. Sem evidência, sem merge. Cada camada valida a anterior: Nagoya roteia e integra, TAMAKOSHI governa e audita, Kyoto entrega artefatos executáveis e Kodama garante qualidade com revisão e testes.
+Sem contrato não há tarefa. Quem produz não audita. Claim sem evidência executável é parcial, nunca done. Merge e aceite final são humanos.
 
 ## Estatísticas
 
