@@ -5,7 +5,7 @@
 Ecossistema de agentes especializados em camadas funcionais inspiradas na arquitetura de redes: roteamento inteligente, governança rigorosa, artefatos executáveis e engenharia de software de alta qualidade.
 
 <!-- KODAMA:BEGIN badges -->
-[![Seguidores](https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) [![Estrelas](https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) [![Rede Muse](https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github)](https://github.com/rede-muse-lucinei)
+[![Estrelas](https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) [![Seguidores](https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github)](https://github.com/Dev-Lucinei) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) [![Rede Muse](https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github)](https://github.com/rede-muse-lucinei)
 <!-- KODAMA:END badges -->
 
 ## Rede Muse
@@ -42,7 +42,7 @@ Organização: https://github.com/rede-muse-lucinei
 
 ## Método
 
-Orquestração determinística, gates de qualidade e evidência auditável em cada entrega. A Rede Muse separa responsabilidades por camada — como uma rede de computadores — para que cada agente opere com fronteiras claras, contratos explícitos e validação independente.
+Sem contrato, sem código. Sem evidência, sem merge. Cada camada valida a anterior: Nagoya roteia e integra, TAMAKOSHI governa e audita, Kyoto entrega artefatos executáveis e Kodama garante qualidade com revisão e testes.
 
 ## Estatísticas
 
