@@ -1,105 +1,105 @@
 {
   "badges": [
     {
-      "label": "Estrelas",
-      "image_url": "https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github",
-      "url": "https://github.com/Dev-Lucinei"
-    },
-    {
-      "label": "Python",
-      "image_url": "https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"
-    },
-    {
-      "label": "Rede Muse",
-      "image_url": "https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github",
-      "url": "https://github.com/rede-muse-lucinei"
-    },
-    {
-      "label": "Seguidores",
       "image_url": "https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github",
+      "label": "Seguidores",
       "url": "https://github.com/Dev-Lucinei"
+    },
+    {
+      "image_url": "https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github",
+      "label": "Estrelas",
+      "url": "https://github.com/Dev-Lucinei"
+    },
+    {
+      "image_url": "https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white",
+      "label": "Python"
+    },
+    {
+      "image_url": "https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github",
+      "label": "Rede Muse",
+      "url": "https://github.com/rede-muse-lucinei"
     }
   ],
   "repos": [
     {
-      "name": "sdlc-agentico",
-      "url": "https://github.com/Dev-Lucinei/sdlc-agentico",
-      "description": "Ciclo de vida de software com agentes",
-      "language": "Python"
+      "name": "blueprint-ai",
+      "description": "Ferramenta para criar documentação de implementação com modelos de IA",
+      "language": "TypeScript",
+      "url": "https://github.com/Dev-Lucinei/blueprint-ai"
     },
     {
-      "name": "opencode-orchestrator",
-      "url": "https://github.com/rede-muse-lucinei/opencode-orchestrator",
-      "description": "Orquestração determinística de agentes com gates e evidência",
-      "language": "Python"
+      "name": "sdlc-agentico",
+      "description": "Ciclo de vida de desenvolvimento de software orientado a agentes",
+      "language": "Python",
+      "url": "https://github.com/Dev-Lucinei/sdlc-agentico"
     },
     {
       "name": "prototipo-agente",
-      "url": "https://github.com/Dev-Lucinei/prototipo-agente",
       "description": "Protótipo de agente de IA",
-      "language": "Python"
+      "language": "Python",
+      "url": "https://github.com/Dev-Lucinei/prototipo-agente"
     },
     {
       "name": "roadmap-estudos",
-      "url": "https://github.com/Dev-Lucinei/roadmap-estudos",
       "description": "Roteiro de estudos",
-      "language": "Python"
-    },
-    {
-      "name": "Curso_Python",
-      "url": "https://github.com/rede-muse-lucinei/Curso_Python",
-      "description": "Material e plataforma de estudo de Python",
-      "language": "Python"
+      "language": "Python",
+      "url": "https://github.com/Dev-Lucinei/roadmap-estudos"
     },
     {
       "name": "Curso-Interativo-Python",
-      "url": "https://github.com/Dev-Lucinei/Curso-Interativo-Python",
       "description": "Curso interativo de Python",
-      "language": "Python"
-    },
-    {
-      "name": "Site-de-divulgacao-de-IA",
-      "url": "https://github.com/Dev-Lucinei/Site-de-divulgacao-de-IA",
-      "description": "Site de divulgação de IA",
-      "language": "HTML"
-    },
-    {
-      "name": "Exemplo-site",
-      "url": "https://github.com/Dev-Lucinei/Exemplo-site",
-      "description": "Meu site GitHub"
-    },
-    {
-      "name": "blueprint-ai",
-      "url": "https://github.com/Dev-Lucinei/blueprint-ai",
-      "description": "Ferramenta para criar documentação de implementação com modelos de IA",
-      "language": "TypeScript"
+      "language": "Python",
+      "url": "https://github.com/Dev-Lucinei/Curso-Interativo-Python"
     },
     {
       "name": "Chronos",
-      "url": "https://github.com/Dev-Lucinei/Chronos",
       "description": "Ferramentas CLI e documentação para o ciclo de vida de software",
-      "language": "Python"
+      "language": "Python",
+      "url": "https://github.com/Dev-Lucinei/Chronos"
+    },
+    {
+      "name": "Site-de-divulgacao-de-IA",
+      "description": "Site de divulgação de IA",
+      "language": "HTML",
+      "url": "https://github.com/Dev-Lucinei/Site-de-divulgacao-de-IA"
+    },
+    {
+      "name": "Exemplo-site",
+      "description": "Meu site GitHub",
+      "url": "https://github.com/Dev-Lucinei/Exemplo-site"
     },
     {
       "name": "byte-a-byte",
-      "url": "https://github.com/rede-muse-lucinei/byte-a-byte",
       "description": "Programação + IA — pipeline, motor, skills e pacotes de episódio",
-      "language": "Python"
+      "language": "Python",
+      "url": "https://github.com/rede-muse-lucinei/byte-a-byte"
+    },
+    {
+      "name": "opencode-orchestrator",
+      "description": "Orquestração determinística de agentes com gates e evidência",
+      "language": "Python",
+      "url": "https://github.com/rede-muse-lucinei/opencode-orchestrator"
+    },
+    {
+      "name": "Curso_Python",
+      "description": "Material e plataforma de estudo de Python",
+      "language": "Python",
+      "url": "https://github.com/rede-muse-lucinei/Curso_Python"
     },
     {
       "name": "curso-arquitetura-ia",
-      "url": "https://github.com/Dev-Lucinei/curso-arquitetura-ia",
-      "description": "Curso de arquitetura de sistemas com IA"
+      "description": "Curso de arquitetura de sistemas com IA",
+      "url": "https://github.com/Dev-Lucinei/curso-arquitetura-ia"
     },
     {
       "name": "authenticator-2fa",
-      "url": "https://github.com/rede-muse-lucinei/authenticator-2fa",
-      "description": "Autenticação em dois fatores (2FA)"
+      "description": "Autenticação em dois fatores (2FA)",
+      "url": "https://github.com/rede-muse-lucinei/authenticator-2fa"
     },
     {
       "name": "infra-agentes",
-      "url": "https://github.com/rede-muse-lucinei/infra-agentes",
-      "description": "Infraestrutura para agentes de IA"
+      "description": "Infraestrutura para agentes de IA",
+      "url": "https://github.com/rede-muse-lucinei/infra-agentes"
     }
   ],
   "schema_version": 1
