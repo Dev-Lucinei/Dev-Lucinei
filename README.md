@@ -22,11 +22,17 @@ Organização: https://github.com/rede-muse-lucinei
 <!-- KODAMA:BEGIN repos -->
 | Repositório | Descrição | Linguagem | Tópicos |
 | --- | --- | --- | --- |
-| [authenticator-2fa](https://github.com/rede-muse-lucinei/authenticator-2fa) | Autenticação em dois fatores (2FA) |  |  |
-| [curso-arquitetura-ia](https://github.com/rede-muse-lucinei/curso-arquitetura-ia) | Curso de arquitetura de sistemas com IA |  |  |
-| [Curso_Python](https://github.com/rede-muse-lucinei/Curso_Python) | Material e plataforma de estudo de Python |  |  |
-| [infra-agentes](https://github.com/rede-muse-lucinei/infra-agentes) | Infraestrutura e ferramentas da rede de agentes |  |  |
-| [OpenCode Orchestrator](https://github.com/rede-muse-lucinei/opencode-orchestrator) | Orquestração determinística de agentes com gates e evidência |  |  |
+| [blueprint-ai](https://github.com/Dev-Lucinei/blueprint-ai) | Ferramenta para criar documentação de implementação com modelos de IA | TypeScript |  |
+| [byte-a-byte](https://github.com/rede-muse-lucinei/byte-a-byte) | Programação + IA — pipeline, motor, skills e pacotes de episódio | Python |  |
+| [Chronos](https://github.com/Dev-Lucinei/Chronos) | Ferramentas CLI e documentação para o ciclo de vida de software | Python |  |
+| [Curso-Interativo-Python](https://github.com/Dev-Lucinei/Curso-Interativo-Python) | Curso interativo de Python | Python |  |
+| [Curso_Python](https://github.com/rede-muse-lucinei/Curso_Python) | Material e plataforma de estudo de Python | Python |  |
+| [Exemplo-site](https://github.com/Dev-Lucinei/Exemplo-site) | Meu site GitHub |  |  |
+| [opencode-orchestrator](https://github.com/rede-muse-lucinei/opencode-orchestrator) | Orquestração determinística de agentes com gates e evidência | Python |  |
+| [prototipo-agente](https://github.com/Dev-Lucinei/prototipo-agente) | Protótipo de agente de IA | Python |  |
+| [roadmap-estudos](https://github.com/Dev-Lucinei/roadmap-estudos) | Roteiro de estudos | Python |  |
+| [sdlc-agentico](https://github.com/Dev-Lucinei/sdlc-agentico) | Ciclo de vida de desenvolvimento de software orientado a agentes | Python |  |
+| [Site-de-divulgacao-de-IA](https://github.com/Dev-Lucinei/Site-de-divulgacao-de-IA) | Site de divulgação de IA | HTML |  |
 <!-- KODAMA:END repos -->
 
 ## Método

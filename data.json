@@ -22,29 +22,69 @@
   ],
   "repos": [
     {
+      "name": "blueprint-ai",
+      "url": "https://github.com/Dev-Lucinei/blueprint-ai",
+      "description": "Ferramenta para criar documentação de implementação com modelos de IA",
+      "language": "TypeScript"
+    },
+    {
+      "name": "sdlc-agentico",
+      "url": "https://github.com/Dev-Lucinei/sdlc-agentico",
+      "description": "Ciclo de vida de desenvolvimento de software orientado a agentes",
+      "language": "Python"
+    },
+    {
+      "name": "prototipo-agente",
+      "url": "https://github.com/Dev-Lucinei/prototipo-agente",
+      "description": "Protótipo de agente de IA",
+      "language": "Python"
+    },
+    {
+      "name": "roadmap-estudos",
+      "url": "https://github.com/Dev-Lucinei/roadmap-estudos",
+      "description": "Roteiro de estudos",
+      "language": "Python"
+    },
+    {
+      "name": "Curso-Interativo-Python",
+      "url": "https://github.com/Dev-Lucinei/Curso-Interativo-Python",
+      "description": "Curso interativo de Python",
+      "language": "Python"
+    },
+    {
+      "name": "Chronos",
+      "url": "https://github.com/Dev-Lucinei/Chronos",
+      "description": "Ferramentas CLI e documentação para o ciclo de vida de software",
+      "language": "Python"
+    },
+    {
+      "name": "Site-de-divulgacao-de-IA",
+      "url": "https://github.com/Dev-Lucinei/Site-de-divulgacao-de-IA",
+      "description": "Site de divulgação de IA",
+      "language": "HTML"
+    },
+    {
+      "name": "Exemplo-site",
+      "url": "https://github.com/Dev-Lucinei/Exemplo-site",
+      "description": "Meu site GitHub"
+    },
+    {
+      "name": "byte-a-byte",
+      "url": "https://github.com/rede-muse-lucinei/byte-a-byte",
+      "description": "Programação + IA — pipeline, motor, skills e pacotes de episódio",
+      "language": "Python"
+    },
+    {
+      "name": "opencode-orchestrator",
+      "url": "https://github.com/rede-muse-lucinei/opencode-orchestrator",
+      "description": "Orquestração determinística de agentes com gates e evidência",
+      "language": "Python"
+    },
+    {
       "name": "Curso_Python",
       "url": "https://github.com/rede-muse-lucinei/Curso_Python",
-      "description": "Material e plataforma de estudo de Python"
-    },
-    {
-      "name": "OpenCode Orchestrator",
-      "url": "https://github.com/rede-muse-lucinei/opencode-orchestrator",
-      "description": "Orquestração determinística de agentes com gates e evidência"
-    },
-    {
-      "name": "curso-arquitetura-ia",
-      "url": "https://github.com/rede-muse-lucinei/curso-arquitetura-ia",
-      "description": "Curso de arquitetura de sistemas com IA"
-    },
-    {
-      "name": "infra-agentes",
-      "url": "https://github.com/rede-muse-lucinei/infra-agentes",
-      "description": "Infraestrutura e ferramentas da rede de agentes"
-    },
-    {
-      "name": "authenticator-2fa",
-      "url": "https://github.com/rede-muse-lucinei/authenticator-2fa",
-      "description": "Autenticação em dois fatores (2FA)"
+      "description": "Material e plataforma de estudo de Python",
+      "language": "Python"
     }
   ],
   "schema_version": 1
