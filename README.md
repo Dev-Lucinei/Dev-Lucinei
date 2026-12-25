@@ -27,6 +27,7 @@ Organização: https://github.com/rede-muse-lucinei
 | [blueprint-ai](https://github.com/Dev-Lucinei/blueprint-ai) | Ferramenta para criar documentação de implementação com modelos de IA | TypeScript |  |
 | [byte-a-byte](https://github.com/rede-muse-lucinei/byte-a-byte) | Programação + IA — pipeline, motor, skills e pacotes de episódio | Python |  |
 | [Chronos](https://github.com/Dev-Lucinei/Chronos) | Ferramentas CLI e documentação para o ciclo de vida de software | Python |  |
+| [curso-arquitetura-ia](https://github.com/Dev-Lucinei/curso-arquitetura-ia) | Curso de arquitetura de sistemas com IA |  |  |
 | [Curso-Interativo-Python](https://github.com/Dev-Lucinei/Curso-Interativo-Python) | Curso interativo de Python | Python |  |
 | [Curso_Python](https://github.com/rede-muse-lucinei/Curso_Python) | Material e plataforma de estudo de Python | Python |  |
 | [Exemplo-site](https://github.com/Dev-Lucinei/Exemplo-site) | Meu site GitHub |  |  |

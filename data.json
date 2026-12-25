@@ -85,6 +85,11 @@
       "url": "https://github.com/rede-muse-lucinei/Curso_Python",
       "description": "Material e plataforma de estudo de Python",
       "language": "Python"
+    },
+    {
+      "name": "curso-arquitetura-ia",
+      "url": "https://github.com/Dev-Lucinei/curso-arquitetura-ia",
+      "description": "Curso de arquitetura de sistemas com IA"
     }
   ],
   "schema_version": 1
