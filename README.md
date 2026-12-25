@@ -1,3 +1,5 @@
+![Rede Muse](assets/banner-rede-muse.svg)
+
 # Lucinei Mendes — Criador e Arquiteto da Rede Muse
 
 Ecossistema de agentes especializados em camadas funcionais inspiradas na arquitetura de redes: roteamento inteligente, governança rigorosa, artefatos executáveis e engenharia de software de alta qualidade.
