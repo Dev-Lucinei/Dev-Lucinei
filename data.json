@@ -1,108 +1,123 @@
 {
-  "user": {
-    "login": "Dev-Lucinei",
-    "name": "Lucinei",
-    "bio": "Arquiteto da Rede Muse · agentes com gates e evidência · K@-75 Treinamentos",
-    "avatar_url": "https://avatars.githubusercontent.com/u/213948760?v=4",
-    "html_url": "https://github.com/Dev-Lucinei"
-  },
-  "agents": [
+  "badges": [
     {
-      "name": "Nagoya",
-      "role": "DNS",
-      "url": "https://github.com/nagoya-lucinei"
+      "label": "Estrelas",
+      "image": "https://img.shields.io/github/stars/Dev-Lucinei?style=flat&logo=github",
+      "link": "https://github.com/Dev-Lucinei"
     },
     {
-      "name": "TAMAKOSHI",
-      "role": "TLS",
-      "url": "https://github.com/tamakoshi-agent"
+      "label": "Python",
+      "image": "https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"
     },
     {
-      "name": "Kyoto",
-      "role": "HTTP",
-      "url": "https://github.com/kyoto-zenilda"
+      "label": "Rede Muse",
+      "image": "https://img.shields.io/badge/Rede_Muse-rede--muse--lucinei-6e40c9?style=flat&logo=github",
+      "link": "https://github.com/rede-muse-lucinei"
     },
     {
-      "name": "Kodama",
-      "role": "Qualidade Python",
-      "url": "https://github.com/kodama-devprogramador"
+      "label": "Seguidores",
+      "image": "https://img.shields.io/github/followers/Dev-Lucinei?style=flat&logo=github",
+      "link": "https://github.com/Dev-Lucinei"
     }
   ],
   "repos": [
     {
-      "name": "sdlc-agentico",
-      "url": "https://github.com/Dev-Lucinei/sdlc-agentico",
-      "description": "SDLC agêntico",
-      "language": "Python"
-    },
-    {
-      "name": "prototipo-agente",
-      "url": "https://github.com/Dev-Lucinei/prototipo-agente",
-      "description": "Protótipo de agente de IA",
-      "language": "Python"
-    },
-    {
-      "name": "roadmap-estudos",
-      "url": "https://github.com/Dev-Lucinei/roadmap-estudos",
-      "description": "Roteiro de estudos",
-      "language": "Python"
-    },
-    {
-      "name": "Curso-Interativo-Python",
-      "url": "https://github.com/Dev-Lucinei/Curso-Interativo-Python",
-      "description": "Curso interativo de Python",
-      "language": "Python"
-    },
-    {
-      "name": "Chronos",
-      "url": "https://github.com/Dev-Lucinei/Chronos",
-      "description": "Ferramentas CLI e documentação para o ciclo de vida de software",
-      "language": "Python"
-    },
-    {
-      "name": "Site-de-divulgacao-de-IA",
-      "url": "https://github.com/Dev-Lucinei/Site-de-divulgacao-de-IA",
-      "description": "Site de divulgação de IA",
-      "language": "HTML"
-    },
-    {
-      "name": "Exemplo-site",
-      "url": "https://github.com/Dev-Lucinei/Exemplo-site",
-      "description": "Meu site GitHub"
+      "name": "blueprint-ai",
+      "owner": "Dev-Lucinei",
+      "description": "Ferramenta para criar documentação de implementação com modelos de IA",
+      "language": "TypeScript",
+      "topics": []
     },
     {
       "name": "byte-a-byte",
-      "url": "https://github.com/rede-muse-lucinei/byte-a-byte",
+      "owner": "rede-muse-lucinei",
       "description": "Programação + IA — pipeline, motor, skills e pacotes de episódio",
-      "language": "Python"
+      "language": "Python",
+      "topics": []
     },
     {
-      "name": "opencode-orchestrator",
-      "url": "https://github.com/rede-muse-lucinei/opencode-orchestrator",
-      "description": "Orquestração determinística de agentes com gates e evidência",
-      "language": "Python"
-    },
-    {
-      "name": "Curso_Python",
-      "url": "https://github.com/rede-muse-lucinei/Curso_Python",
-      "description": "Material e plataforma de estudo de Python",
-      "language": "Python"
+      "name": "Chronos",
+      "owner": "Dev-Lucinei",
+      "description": "Ferramentas CLI e documentação para o ciclo de vida de software",
+      "language": "Python",
+      "topics": []
     },
     {
       "name": "curso-arquitetura-ia",
-      "url": "https://github.com/Dev-Lucinei/curso-arquitetura-ia",
-      "description": "Curso de arquitetura de sistemas com IA"
+      "owner": "Dev-Lucinei",
+      "description": "Curso de arquitetura de sistemas com IA",
+      "language": "",
+      "topics": []
+    },
+    {
+      "name": "Curso-Interativo-Python",
+      "owner": "Dev-Lucinei",
+      "description": "Curso interativo de Python",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "Curso_Python",
+      "owner": "rede-muse-lucinei",
+      "description": "Material e plataforma de estudo de Python",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "Exemplo-site",
+      "owner": "Dev-Lucinei",
+      "description": "Meu site GitHub",
+      "language": "",
+      "topics": []
+    },
+    {
+      "name": "opencode-orchestrator",
+      "owner": "rede-muse-lucinei",
+      "description": "Orquestração determinística de agentes com gates e evidência",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "prototipo-agente",
+      "owner": "Dev-Lucinei",
+      "description": "Protótipo de agente de IA",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "roadmap-estudos",
+      "owner": "Dev-Lucinei",
+      "description": "Roteiro de estudos",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "sdlc-agentico",
+      "owner": "Dev-Lucinei",
+      "description": "Pesquisa e implementação do paradigma do Desenvolvimento Agêntico (A-SDLC) em contexto acadêmico — TCC sobre agentes de IA no ciclo de vida de software",
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "Site-de-divulgacao-de-IA",
+      "owner": "Dev-Lucinei",
+      "description": "Site de divulgação de IA",
+      "language": "HTML",
+      "topics": []
     },
     {
       "name": "authenticator-2fa",
-      "url": "https://github.com/rede-muse-lucinei/authenticator-2fa",
-      "description": "Autenticação em dois fatores (2FA)"
+      "owner": "rede-muse-lucinei",
+      "description": "Autenticação em dois fatores (2FA)",
+      "language": "",
+      "topics": []
     },
     {
       "name": "infra-agentes",
-      "url": "https://github.com/rede-muse-lucinei/infra-agentes",
-      "description": "Infraestrutura para agentes de IA"
+      "owner": "rede-muse-lucinei",
+      "description": "Infraestrutura para agentes de IA",
+      "language": "",
+      "topics": []
     }
-  ],
-  "schema_version": 1
+  ]
 }
