@@ -22,10 +22,10 @@ Organização: https://github.com/rede-muse-lucinei
 <!-- KODAMA:BEGIN repos -->
 | Repositório | Descrição | Linguagem | Tópicos |
 | --- | --- | --- | --- |
-| [Blueprint AI](https://github.com/Dev-Lucinei/blueprint-ai) | Ferramenta para criar documentação de implementação com modelos de IA |  |  |
-| [Byte a Byte](https://github.com/rede-muse-lucinei/byte-a-byte) | Programação + IA — pipeline, motor, skills e pacotes de episódio |  |  |
-| [Chronos](https://github.com/Dev-Lucinei/Chronos) | Ferramentas CLI e sistema de documentação para o ciclo de vida de software |  |  |
+| [authenticator-2fa](https://github.com/rede-muse-lucinei/authenticator-2fa) | Autenticação em dois fatores (2FA) |  |  |
+| [curso-arquitetura-ia](https://github.com/rede-muse-lucinei/curso-arquitetura-ia) | Curso de arquitetura de sistemas com IA |  |  |
 | [Curso_Python](https://github.com/rede-muse-lucinei/Curso_Python) | Material e plataforma de estudo de Python |  |  |
+| [infra-agentes](https://github.com/rede-muse-lucinei/infra-agentes) | Infraestrutura e ferramentas da rede de agentes |  |  |
 | [OpenCode Orchestrator](https://github.com/rede-muse-lucinei/opencode-orchestrator) | Orquestração determinística de agentes com gates e evidência |  |  |
 <!-- KODAMA:END repos -->
 
