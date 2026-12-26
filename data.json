@@ -90,6 +90,16 @@
       "name": "curso-arquitetura-ia",
       "url": "https://github.com/Dev-Lucinei/curso-arquitetura-ia",
       "description": "Curso de arquitetura de sistemas com IA"
+    },
+    {
+      "name": "authenticator-2fa",
+      "url": "https://github.com/rede-muse-lucinei/authenticator-2fa",
+      "description": "Autenticação em dois fatores (2FA)"
+    },
+    {
+      "name": "infra-agentes",
+      "url": "https://github.com/rede-muse-lucinei/infra-agentes",
+      "description": "Infraestrutura para agentes de IA"
     }
   ],
   "schema_version": 1
